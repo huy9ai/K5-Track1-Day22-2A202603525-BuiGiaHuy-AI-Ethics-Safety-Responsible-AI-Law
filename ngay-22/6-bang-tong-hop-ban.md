@@ -2,8 +2,8 @@
 
 > Điền theo [Bài tập 2](../docs/06-table-pattern.md). Cả bàn chốt chung hai phần: **A** tổng hợp theo ngành, **B** kết luận bốn câu hỏi rút ra từ phần A. **Mỗi người** chép cả hai phần vào file này trong repo của mình.
 
-- Bàn số: <!-- Điền -->
-- Thành viên và ngành: <!-- Điền: Họ tên — ngành; Họ tên — ngành; … -->
+- Bàn số: 9
+- Thành viên và ngành: Bùi Gia Huy — Giáo dục / AI tutor; Bùi Đức Tuấn — Media / news / social / political assistant; Đinh Trần Nguyên — HR / tuyển dụng
 
 ## A · Tổng hợp theo ngành
 
@@ -11,15 +11,15 @@ Mỗi ngành trong bàn một dòng; hai người cùng ngành thì gộp chung 
 
 | Ngành | Mức độ high stakes | Harm hay lặp lại | Layer hay bắt đầu lỗi | Human in the loop hoặc guardrail |
 |---|---|---|---|---|
-| <!-- Điền: ngành (người mang) --> | <!-- Điền: Snapshot dòng 2 --> | <!-- Điền: harm lens trong case đã làm --> | <!-- Điền: Harm Map trường 4, ghi rõ nếu là giả thuyết --> | <!-- Điền: Snapshot dòng 4 --> |
-| <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
+| Giáo dục / AI tutor (Bùi Gia Huy) | Cao (tác động trực tiếp đến điểm số, xét tuyển đại học, danh dự học thuật; giáo dục thuộc 6 lĩnh vực rủi ro cao theo QĐ 33/2026) | Opportunity loss · Dignity loss · Misinformation | Model (có căn cứ trong nguồn); Giao diện (UX) và Safety system (giả thuyết) | Cao: giáo viên bộ môn, hội đồng chuyên môn hoặc cán bộ khảo thí độc lập duyệt **trước** khi công bố điểm, hạ bậc điểm hay kỷ luật học thuật, có quyền gạt kết quả AI |
+| Media / news / social / political assistant (Bùi Đức Tuấn) | Cao (AI tự quyết định gỡ hay giữ bài, ảnh hưởng trực tiếp quyền tự do biểu đạt; người đăng không biết bài do AI xử lý, chỉ có cách khiếu nại) | Mất quyền tự do biểu đạt (chính) · Opportunity loss (phụ) | Safety system (có căn cứ trong nguồn ở case Meta Oversight Board; giả thuyết ở case YouTube Q2/2020) | Trung bình: nhân viên kiểm duyệt xem lại bài AI khóa và xử lý khiếu nại; cần thấy lý do AI gắn cờ, ngữ cảnh bài và đủ thời gian cho từng ca |
+| HR / tuyển dụng (Đinh Trần Nguyên) | Cao (ảnh hưởng trực tiếp tới cơ hội việc làm và thu nhập của ứng viên; ứng viên thường không biết bị AI chấm và khó phản đối) | Opportunity loss · Dignity loss | Model và Safety system / quy tắc hệ thống (giả thuyết — nguồn chưa công bố kiến trúc nội bộ) | Cao: recruiter phải đọc lại các hồ sơ bị AI chấm thấp/loại **trước** khi gửi thư từ chối chính thức, có thời gian, thông tin và quyền gạt kết quả AI |
 
 ## B · Bốn câu hỏi
 
 | Câu hỏi | Kết luận của bàn | Case dẫn chứng |
 |---|---|---|
-| Ngành nào high stakes hơn? | <!-- Điền --> | <!-- Điền: tên case (người — ngành) --> |
-| Harm nào hay lặp lại? | <!-- Điền --> | <!-- Điền --> |
-| Layer nào hay bắt đầu lỗi? | <!-- Điền --> | <!-- Điền --> |
-| Ngành nào cần human-in-the-loop hoặc guardrail chặt hơn? | <!-- Điền --> | <!-- Điền --> |
+| Ngành nào high stakes hơn? | Cả 3 ngành đều ở mức **Cao**, nhưng **Giáo dục / AI tutor** và **HR / tuyển dụng** có mức rủi ro trực tiếp và khó đảo ngược hơn ở cơ hội sống: điểm thi/kỷ luật học thuật quyết định suất đại học (giáo dục thuộc 6 lĩnh vực rủi ro cao theo QĐ 33/2026), còn sàng lọc HR ảnh hưởng trực tiếp tới việc làm và thu nhập mà ứng viên khó biết để phản đối. **Media / kiểm duyệt nội dung** cũng ở mức Cao vì chạm tới quyền tự do biểu đạt, nhưng người đăng vẫn có quy trình khiếu nại để khôi phục nội dung. | Thuật toán chuẩn hóa điểm A-Level 2020 của Ofqual (Huy — Giáo dục); Mobley v. Workday (Nguyên — HR); EEOC v. iTutorGroup (Nguyên — HR); YouTube gỡ video tự động Q2/2020 (Tuấn — Media) |
+| Harm nào hay lặp lại? | **Opportunity loss (mất cơ hội)** lặp lại ở cả 3 ngành (mất cơ hội xét tuyển/học bổng ở Giáo dục, mất cơ hội việc làm ở HR, mất cơ hội tiếp cận/phân phối nội dung ở Media). **Dignity loss (tổn hại phẩm giá/danh dự)** lặp lại ở 2 ngành Giáo dục và HR (bị nghi gian lận oan, hạ điểm hoặc bị loại vì tuổi tác). Ngành Media nổi bật thêm **mất quyền tự do biểu đạt**. | Nghiên cứu 7 GPT detectors ĐH Stanford (Huy — Giáo dục); Thuật toán điểm A-Level 2020 của Ofqual (Huy — Giáo dục); Mobley v. Workday (Nguyên — HR); EEOC v. iTutorGroup (Nguyên — HR); Colombian police cartoon, Meta Oversight Board 2022 (Tuấn — Media) |
+| Layer nào hay bắt đầu lỗi? | Tách riêng căn cứ và giả thuyết: **Có căn cứ trong nguồn** gồm **Model** (Giáo dục: cơ chế perplexity và công thức chuẩn hóa điểm lịch sử) và **Safety system** (Media: kho ảnh đối chiếu tự động của Meta). **Giả thuyết** (nguồn không công bố kiến trúc nội bộ) gồm **Safety system** lặp lại ở cả 3 ngành, **Model** ở HR và **Giao diện UX** ở Giáo dục. Do phần lớn ở HR và một phần Media/Giáo dục là giả thuyết, kết luận **Safety system** là lớp khởi phát phổ biến nhất chỉ mang tính **giả thuyết**. | Colombian police cartoon, Meta Oversight Board 2022 (Tuấn — Media — có căn cứ Safety system); Nghiên cứu 7 GPT detectors ĐH Stanford và Thuật toán A-Level 2020 của Ofqual (Huy — Giáo dục — có căn cứ Model, giả thuyết Safety system và UX); YouTube gỡ video tự động Q2/2020 (Tuấn — Media — giả thuyết Safety system); Mobley v. Workday và EEOC v. iTutorGroup (Nguyên — HR — giả thuyết Model và Safety system) |
+| Ngành nào cần human-in-the-loop hoặc guardrail chặt hơn? | **Giáo dục / AI tutor** và **HR / tuyển dụng** cần human-in-the-loop chặt ở bước **tiền kiểm (trước khi ra quyết định)** vì sai một lần (hạ điểm thi, kỷ luật đạo văn oan, loại hồ sơ tự động) rất khó khắc phục khi kỳ xét tuyển hoặc đợt tuyển dụng đã kết thúc. **Media / kiểm duyệt nội dung** có lưu lượng lớn nên cần cơ chế **hậu kiểm, khiếu nại nhanh** kết hợp guardrail rà soát định kỳ kho đối chiếu tự động để không lặp lại lỗi gỡ nhầm kéo dài nhiều tháng. | Thuật toán chuẩn hóa điểm A-Level 2020 của Ofqual (Huy — Giáo dục); EEOC v. iTutorGroup (Nguyên — HR); Mobley v. Workday (Nguyên — HR); Colombian police cartoon, Meta Oversight Board 2022 (Tuấn — Media); YouTube gỡ video tự động Q2/2020 (Tuấn — Media) |
